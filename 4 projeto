@@ -1,0 +1,8 @@
+Algoritmo "primeiro"
+var
+msg:caractere
+Inicio
+msg <- "ola, mundo!"
+    Escreval ("mensagem", msg)
+
+FimAlgoritmo 
