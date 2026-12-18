@@ -1,0 +1,11 @@
+Algoritmo "creuza01"
+    Var
+    ano_atual, ano_nasc, idade: inteiro
+Inicio
+     Escreva ("em que ano nos estamos? ")
+     leia (ano_nasc)
+     Escreva("em que ano eu nasci?")
+     leia (ano_atual) 
+    idade <-ano_atual - ano_nasc
+    escreva ("minha idade será ", idade)
+FimAlgoritmo
