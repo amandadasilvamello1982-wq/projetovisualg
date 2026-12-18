@@ -1,0 +1,6 @@
+Algoritmo "primeiro"
+var
+x: inteiro
+inicio
+    escreva("ola, mundo! ")
+FimAlgoritmo
