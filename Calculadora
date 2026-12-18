@@ -1,0 +1,11 @@
+algoritmo "semnome"
+var
+ n1, N2, s: inteiro
+Inicio
+escreva("informe um numero: ")
+leia (n1)
+escreva("informe outro número: ")
+leia (n2)
+s <- n1 + n2
+escreva ("a soma e  ",  s)
+fimalgoritmo 
